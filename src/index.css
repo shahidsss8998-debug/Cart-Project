@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+    body, html {
+        @apply no-scrollbar;
+    }
+}
+
+@layer utilities {
+
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+}
+
+.quantity p {
+    border: 1px solid oklch(70.7% 0.022 261.325);
+    cursor: pointer;
+}
+
+
+.quantity-1 {
+    border-radius: 4px 0 0 4px;
+}
+
+.quantity-3 {
+    border-radius: 0 4px 4px 0;
+}
+
+.last {
+    margin-top: 0.3rem;
+}
+
+.btn-check {
+    margin-bottom: 1rem;
+}
